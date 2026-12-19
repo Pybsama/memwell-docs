@@ -1,0 +1,38 @@
+site_name: memwell
+site_description: Self-hosted memory store for AI agents
+site_url: https://skelf-research.github.io/memwell-docs/
+repo_url: https://github.com/Skelf-Research/memwell
+repo_name: Skelf-Research/memwell
+edit_uri: https://github.com/Skelf-Research/memwell-docs/edit/main/docs/
+copyright: Copyright &copy; 2026 Skelf Research Ltd. MIT licensed.
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+
+nav:
+  - Home: index.md
+  - Quick start: quickstart.md
+  - Configuration: configuration.md
+  - HTTP API: api.md
+  - Python client: client.md
+  - How it works: how-it-works.md
