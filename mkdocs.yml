@@ -35,4 +35,5 @@ nav:
   - Configuration: configuration.md
   - HTTP API: api.md
   - Python client: client.md
+  - Use with LangChain: langchain.md
   - How it works: how-it-works.md

@@ -9,6 +9,8 @@ uv add "memwell-client @ git+https://github.com/Skelf-Research/memwell-python"
 # or: pip install "git+https://github.com/Skelf-Research/memwell-python"
 ```
 
+See [Use with LangChain](langchain.md) to connect a collection to a retriever.
+
 ## Example
 
 ```python
